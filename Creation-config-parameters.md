@@ -10,6 +10,8 @@ objects:
     velocity: !q [[0, 0, 0], kms]
 ```
 
+This code will create FITS file with one material point of mass 4*10^8 masses of the Sun in the origin with no initial velocity.
+
 # Reference
 
 ## File
