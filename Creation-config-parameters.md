@@ -1,4 +1,4 @@
-## Minimal working example
+# Minimal working example
 
 ```yaml
 output_file: '/data/test.fits'
@@ -10,7 +10,7 @@ objects:
     velocity: !q [[0, 0, 0], kms]
 ```
 
-## Reference
+# Reference
 
 ### File
 | Name of parameter | Type       | Reqired? | Default value | Description                                            |
