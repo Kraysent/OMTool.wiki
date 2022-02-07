@@ -31,9 +31,5 @@ This module is responsible for the visualization of file with snapshots (for exa
 ```bash
 python main.py analize /path/to/config/file.yaml
 ```
-If done right it should produce a lot of pictures (the same amount as number of timestamps in the input file) similar to this one: 
-
-![](examples/image.png)
-
 
 __This program is under heavy development so some things (or all of them) might work not as expected or not work at all.__
