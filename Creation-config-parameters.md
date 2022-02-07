@@ -17,4 +17,4 @@ objects:
 |-------------------|------------|----------|---------------|--------------------------------------------------------|
 | `output_file`     | `string`   | `True`   | -             | Full path to file where the snapshot would be exported |
 | `overwrite`       | `bool`     | `False`  | `False`       | If `True` will overwrite if file already exists        |
-| `objects`         | []`Object` | `True`   | -             | Represents list of objects to add to the snapshot      |
+| `objects`         | `[]Object` | `True`   | -             | Represents list of objects to add to the snapshot      |
