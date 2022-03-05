@@ -8,4 +8,4 @@
 * [Integration](https://github.com/Kraysent/OMTool/blob/main/examples/integration_schema.json), [Example](https://github.com/Kraysent/OMTool/blob/main/examples/integration_config.yaml)
 * [Analysis](https://github.com/Kraysent/OMTool/blob/main/examples/analysis_schema.json), [Example](https://github.com/Kraysent/OMTool/blob/main/examples/analysis_config.yaml)
 
-You can view them in any JSON viewer. 
+You can view schemas in any JSON viewer. 
